@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Você me ama?</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+    <body>
+
+        <DIV class="container ">
+             <h1>Vamos namorar?❤️</h1>
+        
+            <DIV class="buttons">
+                <button id="yesBtn">Sim</button>
+                <button id="noBtn">Não</button>
+            </DIV>
+        </DIV>
+       
+        <script src="script.js"></script>
+    
+    </body>
+</html>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #ffe5ec;
+    overflow: hidden;
+}
+
+.container{
+    text-align: center;
+}
+
+h1{
+    margin-bottom: 30px;
+    font-size: 45px;
+}
+
+.buttons{
+    width: 100px;
+    height: 70px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    color: white;
+    font-size: 40px;
+}
+
+#yesBtn{
+    background-color: #ff7aa2;
+
+}
+#noBtn{
+    background: #ff3f6c;
+    position :center;
+    left: 150px;
+}
+ console.log("JavaScript carregou");
+ // Seleciona os botões pelo ID
+ const noBtn = document.getElementById("noBtn");
+ const yesBtn =document.getElementById("yesBtn");
+ // Quando o mouse passar por cima do botão "Não"
+ noBtn.addEventListener("mouseover", () => {
+    // Largura disponível na tela
+    const maxX = window.innerWidth - noBtn.offsetWidth;
+
+    // Altura disponível na tela
+    const maxY = window.innerHeight - noBtn.offsetHeight;
+
+    // Gera posições aleatorias
+    const randomX = Math.floor(Math.random() * maxX);
+    const randomY = Math.floor(Math.random() * maxY);
+
+    // Faz o botão fugir
+    noBtn.style.position = "absolute";
+    noBtn.style.left = randomX + "px";
+    noBtn.style.top = randomY + "px";
+ });
+
+ // Quando clicar no sim
+ yesBtn.addEventListener("click", () => {
+    alert("Eu sei que você quer hihi, espera só mais um pouquinho ❤️");
+ })
+ // Quando clicar no sim
+yesBtn.addEventListener("click", () => {
+    window.open("https://youtu.be/hh9WgYHRuhU?si=qG1yroC9FFqaa-uO", "_blank"); // Coloque o seu link aqui
+});
